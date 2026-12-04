@@ -16,3 +16,6 @@ Python 3.15.2
 69047191fc427f2f92828279aae1d90d8eeda7ab
 x64
 ```
+
+## Reflection
+AI tools like GitHub Copilot are helpful for quickly writing standard boilerplate and common functions, which saves setup time. However, they only handle the happy path unless given explicit constraints, so relying on them blindly can let edge-case bugs like `ZeroDivisionError` slip through. Writing automated unit tests with `pytest` before trusting AI output catches hidden assumptions immediately and forces you to verify that the code actually meets every requirement.
