@@ -19,10 +19,13 @@ x64
 
 ## Reflection
 1. What did the AI get right, and what did it get wrong or leave out?
+
 Copilot gave me an average function using sum (grades)/len (grades). It worked for the first two tests but it crashed eventually on an empty list ([ ]) with a ZeroDivisionError.
 
 2. Why should you write tests before trusting AI-generated code?
+
 The AI-generated code seemed correct but it still contains errors. I run my pytest test first and then the empty list test immediately found the problem. This reminds me to test different inputs instead of straightly assuming the code will just always work.
 
 3. Why does it matter that your commits show your real name and email?
+
 It's a marking and proof that the work in my repo actually belongs to me. My professor and teammates can see who made each change through GitHub.
