@@ -18,4 +18,8 @@ x64
 ```
 
 ## Reflection
-AI tools like GitHub Copilot are helpful for quickly writing standard boilerplate and common functions, which saves setup time. However, they only handle the happy path unless given explicit constraints, so relying on them blindly can let edge-case bugs like `ZeroDivisionError` slip through. Writing automated unit tests with `pytest` before trusting AI output catches hidden assumptions immediately and forces you to verify that the code actually meets every requirement.
+Copilot gave me an average function using sum (grades)/len (grades). It worked for the first two tests but it crashed eventually on an empty list ([ ]) with a ZeroDivisionError.
+
+The AI-generated code seemed correct but it still contains errors. I run my pytest test first and then the empty list test immediately found the problem. This reminds me to test different inputs instead of straightly assuming the code will just always work.
+
+It's a marking and proof that the work in my repo actually belongs to me. My professor and teammates can see who made each change through GitHub.
